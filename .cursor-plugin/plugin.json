@@ -1,0 +1,32 @@
+{
+  "name": "sandbase",
+  "version": "0.1.0",
+  "description": "Find AI models and data APIs, inspect their inputs and prices, and run selected tools with your SandBase account.",
+  "displayName": "SandBase",
+  "author": {
+    "name": "SandBase",
+    "url": "https://www.sandbase.ai"
+  },
+  "keywords": [
+    "mcp",
+    "data",
+    "models"
+  ],
+  "license": "Apache-2.0",
+  "homepage": "https://www.sandbase.ai",
+  "logo": "assets/sandbase.svg",
+  "mcpServers": "./mcp.json",
+  "variables": {
+    "type": "object",
+    "properties": {
+      "SANDBASE_API_KEY": {
+        "type": "string",
+        "title": "SandBase API key",
+        "description": "Use a dedicated SandBase API key from https://www.sandbase.ai/console/keys. Enter the key without a Bearer prefix."
+      }
+    },
+    "required": [
+      "SANDBASE_API_KEY"
+    ]
+  }
+}
